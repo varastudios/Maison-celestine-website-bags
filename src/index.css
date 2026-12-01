@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-aubergine: #3E000C;
+  --color-aubergine-deep: #290007;
+  --color-aubergine-soft: #631624;
+  --color-sky-atelier: #C9FBFF;
+  --color-sky-mist: #E7FEFF;
+  --color-sky-porcelain: #F6FEFF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F6FEFF;
+    color: #3E000C;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars matching aubergine & sky palette */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E7FEFF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(62, 0, 12, 0.25);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(62, 0, 12, 0.45);
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Maison Célestine — 3D Pleated Handbag Boutique",
+  "description": "An interactive 3D luxury boutique showcasing handcrafted pleated shoulder handbags in an aubergine maroon and sky baby-blue atelier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
